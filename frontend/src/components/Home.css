@@ -1,0 +1,411 @@
+/* Styles pour la section hero */
+.hero-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  width: 100%;
+  height: 90vh;
+  background-image: url('/cakes.png');
+  background-size: cover;
+  background-position: center;
+  color: #d60b52;
+  margin: 0;
+  padding: 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.hero-title {
+  font-weight: bold;
+  font-size: calc(2rem + 4vw);
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  margin-bottom: 1rem;
+  animation: fadeInDown 1s ease-out;
+}
+
+.hero-subtitle {
+  font-size: 1.5rem;
+  color: white;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+  margin-bottom: 2rem;
+  animation: fadeInUp 1s ease-out 0.3s both;
+}
+
+.hero-button {
+  display: inline-block;
+  background-color: #d60b52;
+  color: white;
+  padding: 12px 35px;
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  text-decoration: none;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(214, 11, 82, 0.4);
+  animation: fadeIn 1s ease-out 0.6s both;
+}
+
+.hero-button:hover {
+  background-color: #b50a46;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(214, 11, 82, 0.5);
+}
+
+/* Styles pour le titre animé */
+.animated-title {
+  color: #d60b52;
+  padding: 20px 0;
+  margin: 3rem 0 2rem;
+  position: relative;
+  animation: fadeIn 1s ease-out;
+}
+
+.animated-title::after {
+  content: '';
+  display: block;
+  width: 100px;
+  height: 3px;
+  background: #d60b52;
+  margin: 15px auto 0;
+  border-radius: 2px;
+}
+
+/* Menu catégories */
+.menu-container {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0 3rem;
+  flex-wrap: wrap;
+  padding: 0 15px;
+}
+
+.menu-item {
+  border: none;
+  background: none;
+  padding: 12px 24px;
+  margin: 8px;
+  border-radius: 50px;
+  font-weight: 500;
+  color: #6c757d;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.menu-item:hover {
+  color: #d60b52;
+  background-color: rgba(214, 11, 82, 0.1);
+  transform: translateY(-2px);
+}
+
+.menu-item.active {
+  background-color: #d60b52;
+  color: white;
+  box-shadow: 0 4px 15px rgba(214, 11, 82, 0.3);
+}
+
+/* Cartes produits */
+.container.mt-4 {
+  margin-top: 2rem !important;
+  margin-bottom: 4rem;
+}
+
+.card {
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  height: 100%;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+.card-body {
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-title {
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.card-text {
+  color: #d60b52;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: auto;
+}
+
+
+/* Section Avantages - Cartes avec effet de survol */
+.advantages-section {
+  background: linear-gradient(135deg, #fff6f9 0%, #fef7ff 100%);
+  padding: 3rem 0;
+  margin: 4rem 0;
+}
+
+.advantages-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.advantages-title {
+  color: #d60b52;
+  text-align: center;
+  margin-bottom: 3rem;
+  font-size: 2.2rem;
+  position: relative;
+  padding-bottom: 15px;
+  animation: fadeInUp 1s ease-out;
+}
+
+.advantages-title::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 3px;
+  background: #d60b52;
+  border-radius: 2px;
+}
+
+.advantages-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; 
+  gap: 2rem; 
+}
+
+.advantage-card {
+  background: white;
+  border-radius: 15px;
+  padding: 2.5rem 2rem;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.4s ease;
+  opacity: 0;
+  transform: translateY(30px);
+  animation: cardAppear 0.6s ease-out forwards;
+  position: relative;
+  overflow: hidden;
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  max-width: 280px;
+}
+
+.advantage-card:nth-child(1) { animation-delay: 0.1s; }
+.advantage-card:nth-child(2) { animation-delay: 0.2s; }
+.advantage-card:nth-child(3) { animation-delay: 0.3s; }
+.advantage-card:nth-child(4) { animation-delay: 0.4s; }
+.advantage-card:nth-child(5) { animation-delay: 0.5s; }
+
+.advantage-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.advantage-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+  display: block;
+  transition: all 0.4s ease;
+}
+
+.advantage-card h5 {
+  color: #d60b52;
+  font-weight: 600;
+  margin-bottom: 0;
+  font-size: 1.4rem;
+  transition: all 0.4s ease;
+}
+
+.advantage-details {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: #d60b52;
+  color: white;
+  padding: 2.5rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transform: scale(0.9);
+  transition: all 0.4s ease;
+  border-radius: 15px;
+  text-align: center;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.advantage-card:hover .advantage-details {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.advantage-card:hover .advantage-icon,
+.advantage-card:hover h5 {
+  opacity: 0;
+  transform: translateY(-20px);
+}
+
+/* Responsive design pour les avantages */
+@media (max-width: 768px) {
+  .advantages-grid {
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+  }
+  
+  .advantage-card {
+    padding: 2rem 1.5rem;
+    min-height: 200px;
+    max-width: 250px;
+  }
+  
+  .advantage-icon {
+    font-size: 3rem;
+  }
+  
+  .advantage-card h5 {
+    font-size: 1.2rem;
+  }
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes cardAppear {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  
+  .hero-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .hero-button {
+    font-size: 1rem;
+    padding: 10px 25px;
+  }
+  
+  .menu-item {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+    margin: 5px;
+  }
+  
+  .advantages-title {
+    font-size: 1.8rem;
+  }
+  
+  .advantages-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+  
+  .advantage-card {
+    padding: 1.5rem 1rem;
+  }
+  
+  .advantage-icon {
+    font-size: 2.5rem;
+  }
+  
+  .card {
+    margin-bottom: 1.5rem;
+  }
+}
+
+/* État quand aucun produit n'est trouvé */
+.text-center.mt-4 {
+  font-size: 1.2rem;
+  color: #6c757d;
+  padding: 3rem 0;
+  font-style: italic;
+}
